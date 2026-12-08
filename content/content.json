@@ -12,7 +12,7 @@
       "availability_fr": "En poste",
       "availability_en": "Employed",
       "avatar_filename": "avatar-aristide-ca28dd56.png",
-      "cv_filename": "cv-aristide-62c57e03.pdf",
+      "cv_filename": "CV_2026-12-08_BI_KOUE_JEAN_NOEL_ARISTIDE_SUY-234310f3.pdf",
       "email": "jeanoelsuyaristide@gmail.com",
       "linkedin_url": "https://www.linkedin.com/in/bi-koue-aristide",
       "github_url": "https://github.com/MonsieurSUY",
@@ -20,7 +20,7 @@
       "hero_tags_fr": "Statistique, Informatique, Économie",
       "hero_tags_en": "Statistics, Software, Economics",
       "formspree_id": "xqpqldbp",
-      "updated_at": "2026-11-19T13:39:41.599429"
+      "updated_at": "2026-12-08T12:31:08.231700"
     }
   ],
   "skill": [
@@ -434,6 +434,16 @@
       "verification_url": "",
       "category": "formation",
       "order": 14
+    },
+    {
+      "id": 12,
+      "institution": "FORMATION (PHASAOC)- Volet UEMOA",
+      "degree_fr": "Big Data Analytique",
+      "degree_en": "Big Data Analytics",
+      "year": "Du 30 novembre au 04",
+      "verification_url": "",
+      "category": "formation",
+      "order": 8
     }
   ],
   "testimonial": [],
